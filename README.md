@@ -9,6 +9,8 @@
 
 **FORMICA LANGTONIANA** è un simulatore interattivo dell'automa cellulare bidimensionale ideato da **Christopher Langton (1986)** e delle sue generalizzazioni a stati multipli (Turmiti con alfabeto `R`, `L`, `U`, `N`), ambientato su una superficie a **topologia toroidale** con doppia rappresentazione (**Toro 2D** planare e **Toro 3D** prospettico ruotabile) e un'interfaccia ispirata alle macchine meccaniche di calcolo in carbone, bronzo e ottone.
 
+[Puoi usarla qui](https://tagtthespellcaster.github.io/Formica-Langtoniana/)
+
 ## Caratteristiche principali
 
 * **Motore multi-stato toroidale (`R` / `L` / `U` / `N`):** supporta sia la regola classica a 2 stati (`RL`, caratterizzata dalla transizione dal caos all'autostrada periodica di 104 passi intorno ai 10.000 passi) sia sequenze generalizzate fino a 16 stati ciclici con istruzioni di sterzata:
